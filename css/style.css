@@ -18,16 +18,62 @@
    ========================================================= */
 
 /* ===== VARIABLES : charte graphique ===== */
+:root{
+ --page:#F3FAEA;
+  --couleur1:#000000;
+  --couleur2:#D9D9D9;
+  --couleur3:#AD7315;
+  --couleur4:#DD5151;
+  --couleur5:#FFFFFF;
+  --couleur6:#79BA2E;
+  --couleur8:#30500B;
+  --couleur9:#AD1515;
+  --couleur10:#B6DE88;
+  --couleur11:#5F665E;
 
+}
 
 /* ===== BASE ===== */
 
+*{
+  box-sizing:border-box;
+  margin:1%;
+  padding: auto;
+  color: #B6DE88;
+}
 
 /* ===== EN-TÊTE ET MENU ===== */
+.accueil{
+  background-image: url("../images/Drone-agricole au-dessus-des cultures.png" );
+  background-size: cover;
+  font-weight: 50px;
+  object-fit: cover;
+ 
+
+}
+h1{
+  font-size: 20px;
+  color: var(--couleur1);
+  font-family: 'Ovo' ;
+  font-weight: 'regular';
+  font-weight: 200;
+}
 
 
 /* ===== CONTENU ===== */
+h2{
+   font-size: 12px;
+   color: var(--couleur1);
+  font-family: 'Oswald' ;
+  font-weight: 'regular';
+}
 
+p{
+  color: #000000;
+}
+.p1{
+  color: #FFFFFF;
+}
 
 /* ===== FORMULAIRES ===== */
 
