@@ -4,7 +4,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
   <meta name="description"
     content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
   <title>Cartographie — CartoDrone</title>
@@ -13,232 +12,289 @@
 </head>
 
 <body>
-  <header>
-    <a href="index.html"><img src="../images/Logo.png" alt="logo" width="109" height="71"></a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+  <!-- EN-TÊTE HARMONISÉ -->
+  <header class="header-page">
+    <div class="top-bar">
+      <a href="../index.html" class="logo-link">
+        <img src="../images/Logo.png" alt="logo" width="109" height="71">
+        <div class="brand-titles">
+          <span class="brand-name">CartoDrone</span>
+          <span class="brand-sub">DIGITAL FARMING SCHOOL</span>
+        </div>
+      </a>
+
+      <button class="burger-btn" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav aria-label="Menu principal" class="main-nav">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
+          <li><a href="fosse.html">Fosse pédologique</a></li>
+          <li><a href="analyses.html">Analyses du sol</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section>
+  <main class="page-carto">
+    <!-- INTRO CARTOGRAPHIE -->
+    <section class="carto-intro">
       <h1>Cartographie de la parcelle par drone</h1>
       <h2>Voir la terre autrement grâce au drone</h2>
-      <img src="../images/IMG-drone-page carto.jpg" alt="image" width="328" height="206">
-      <p>La cartographie par drone permet d’obtenir une
-        vue aérienne détaillée d’une parcelle.
-        Grâce aux images collectées, nous pouvons
-        mieux observer son organisation et disposer
-        de données utiles à son étude.</p>
-      <button>Découvrir notre mission</button>
+      <div class="carto-intro-card">
+        <img src="../images/IMG-drone-page carto.jpg" alt="Drone au-dessus de la parcelle" width="328" height="206">
+        <div class="carto-intro-texte">
+          <p>La cartographie par drone permet d’obtenir une
+            vue aérienne détaillée d’une parcelle.
+            Grâce aux images collectées, nous pouvons
+            mieux observer son organisation et disposer
+            de données utiles à son étude.</p>
+          <a href="#mission" class="btn-vert">Découvrir notre mission</a>
+        </div>
+      </div>
     </section>
 
-    <section>
+    <!-- NOTRE MISSION -->
+    <section id="mission" class="carto-mission">
       <h2>Notre mission</h2>
-      <img src="../images/image_196c9374.jpg" alt="image" width="337" height="404">
-      <p>Notre mission consiste à utiliser la technologie
-        drone pour réaliser une cartographie de la
-        parcelle étudiée.
-        Cette démarche permet de recueillir des
-        informations visuelles et géographiques
-        afin de mieux comprendre la zone observée.</p>
+      <div class="mission-grid">
+        <img src="../images/image_196c9374.jpg" alt="Opération de cartographie" width="337" height="404">
+        <p>Notre mission consiste à utiliser la technologie
+          drone pour réaliser une cartographie de la
+          parcelle étudiée.
+          Cette démarche permet de recueillir des
+          informations visuelles et géographiques
+          afin de mieux comprendre la zone observée.</p>
+      </div>
     </section>
 
-    <section>
+    <!-- NOS OUTILS DE TERRAIN -->
+    <section class="carto-outils">
       <h2>Nos outils de terrain</h2>
-      <p>La réalisation de cette mission repose sur plusieurs
+      <p class="section-sous-titre">La réalisation de cette mission repose sur plusieurs
         équipements et outils numériques.
         Chacun intervient à une étape précise, de la préparation
         du vol jusqu’au traitement des images.</p>
-      <div>
-        <h3>01 — Le drone</h3>
-        <img src="../images/drone-avata-2-fly-more-dji page cato.webp" alt="image" width="273" height="276">
-        <p>Un équipement aérien utilisé pour survoler la parcelle
-          et capturer des images de sa surface.</p>
-      </div>
-      <div>
-        <h3>02 — Le GPS</h3>
-        <img src="../images/capteurs-carto.jpg" alt="image" width="273" height="276">
-        <p>Un outil permettant de relever les coordonnées
-          géographiques et d’identifier les points de contrôle.</p>
-      </div>
-      <div>
-        <h3>03 — Les logiciels</h3>
-        <img src="../images/image_31d17920.jpg" alt="image" width="343" height="213">
-        <p>Des outils numériques utilisés pour planifier le vol
-          et traiter les images collectées.</p>
+
+      <div class="outils-grid">
+        <div class="outil-card">
+          <h3>01 — Le drone</h3>
+          <img src="../images/drone-avata-2-fly-more-dji page cato.webp" alt="Le drone" width="273" height="276">
+          <p>Un équipement aérien utilisé pour survoler la parcelle
+            et capturer des images de sa surface.</p>
+        </div>
+
+        <div class="outil-card">
+          <h3>02 — Le GPS</h3>
+          <img src="../images/capteurs-carto.jpg" alt="Le GPS" width="273" height="276">
+          <p>Un outil permettant de relever les coordonnées
+            géographiques et d’identifier les points de contrôle.</p>
+        </div>
+
+        <div class="outil-card">
+          <h3>03 — Les logiciels</h3>
+          <img src="../images/image_31d17920.jpg" alt="Les logiciels" width="343" height="213">
+          <p>Des outils numériques utilisés pour planifier le vol
+            et traiter les images collectées.</p>
+        </div>
       </div>
     </section>
 
-    <section>
+    <!-- PRÉPARATION DU VOL -->
+    <section class="carto-preparation">
       <h2>Préparation du vol</h2>
-      <p>Avant le décollage, plusieurs paramètres doivent être
+      <p class="section-sous-titre">Avant le décollage, plusieurs paramètres doivent être
         définis pour assurer une collecte de données organisée
         et adaptée à la parcelle.</p>
-      <h2>Les paramètres de planification :</h2>
-      <div>
-        <h3>Zone à couvrir</h3>
-        <figure>
-          <img src="../images/zone-a-couvrir.avif" alt="image" width="170" height="170">
-          <figcaption>Délimitation de la surface <br>
-            concernée par la mission.</figcaption>
-        </figure>
-      </div>
-      <div>
-        <h3>Hauteur de vol</h3>
-        <figure>
-          <img src="../images/hauteur-de-vol.png" alt="image" width="170" height="170">
-          <figcaption>Définition de l’altitude à laquelle<br>
-            le drone doit évoluer.</figcaption>
-        </figure>
-      </div>
-      <div>
-        <h3>Recouvrement des images</h3>
-        <figure>
-          <img src="../images/recuperationdes images.jpg" alt="image" width="170" height="170">
-          <figcaption>Détermination du chevauchement<br>
-            longitudinal et latéral entre<br>
-            les prises de vue.</figcaption>
-        </figure>
-      </div>
-      <div>
-        <h3>Vitesse de déplacement</h3>
-        <figure>
-          <img src="../images/vitessededeplacement.jpg" alt="image" width="170" height="170">
-          <figcaption>Réglage de la vitesse du drone <br>
-            pendant la collecte.</figcaption>
-        </figure>
-      </div>
-      <div>
-        <h3>Conditions météorologiques</h3>
-        <figure>
-          <img src="../images/condition-meteo.webp" alt="image" width="170" height="170">
-          <figcaption>Vérification de la météo avant <br>
-            le lancement du vol.</figcaption>
-        </figure>
-      </div>
-      <div>
-        <h3>Sécurité et réglementation</h3>
-        <figure>
-          <img src="../images/reglementationetsecurite.jpg" alt="image" width="170" height="170">
-          <figcaption>Prise en compte des consignes<br>
-            de sécurité et des règles <br>
-            applicables.</figcaption>
-        </figure>
-      </div>
-    </section>
-    <section>
-      <h2>Collecte de données (drone et GPS)</h2>
-      <p>Une fois le plan de vol établi, le drone survole la parcelle et capture
-        une série d’images. Les informations recueillies constituent
-        la matière première de notre travail cartographique.</p>
-      <div>
-        <h3>Date du vol</h3>
-        <p>12 Décembre 2026</p>
-      </div>
-      <div>
-        <h4>Durée de la mission</h4>
-        <p>30 minutes</p>
-      </div>
-      <div>
-        <h4>Nombre de photographies collectées</h4>
-        <p>342 clichés HD</p>
-      </div>
-      <div>
-        <h4>Points de contrôle relevés au GPS</h4>
-        <p>5 points GPC</p>
+      <h3 class="sous-titre-gold">Les paramètres de planification :</h3>
+
+      <div class="parametres-grid">
+        <div class="param-card">
+          <h4>Zone à couvrir</h4>
+          <figure>
+            <img src="../images/zone-a-couvrir.avif" alt="Zone à couvrir" width="170" height="170">
+            <figcaption>Délimitation de la surface <br>
+              concernée par la mission.</figcaption>
+          </figure>
+        </div>
+
+        <div class="param-card">
+          <h4>Hauteur de vol</h4>
+          <figure>
+            <img src="../images/hauteur-de-vol.png" alt="Hauteur de vol" width="170" height="170">
+            <figcaption>Définition de l’altitude à laquelle<br>
+              le drone doit évoluer.</figcaption>
+          </figure>
+        </div>
+
+        <div class="param-card">
+          <h4>Recouvrement des images</h4>
+          <figure>
+            <img src="../images/recuperationdes images.jpg" alt="Recouvrement des images" width="170" height="170">
+            <figcaption>Détermination du chevauchement<br>
+              longitudinal et latéral entre<br>
+              les prises de vue.</figcaption>
+          </figure>
+        </div>
+
+        <div class="param-card">
+          <h4>Vitesse de déplacement</h4>
+          <figure>
+            <img src="../images/vitessededeplacement.jpg" alt="Vitesse de déplacement" width="170" height="170">
+            <figcaption>Réglage de la vitesse du drone <br>
+              pendant la collecte.</figcaption>
+          </figure>
+        </div>
+
+        <div class="param-card">
+          <h4>Conditions météorologiques</h4>
+          <figure>
+            <img src="../images/condition-meteo.webp" alt="Conditions météorologiques" width="170" height="170">
+            <figcaption>Vérification de la météo avant <br>
+              le lancement du vol.</figcaption>
+          </figure>
+        </div>
+
+        <div class="param-card">
+          <h4>Sécurité et réglementation</h4>
+          <figure>
+            <img src="../images/reglementationetsecurite.jpg" alt="Sécurité et réglementation">
+            <figcaption>Prise en compte des consignes<br>
+              de sécurité et des règles <br>
+              applicables.</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
-    <section>
+    <!-- COLLECTE DE DONNÉES -->
+    <section class="carto-collecte">
+      <h2>Collecte de données (drone et GPS)</h2>
+      <p class="section-sous-titre">Une fois le plan de vol établi, le drone survole la parcelle et capture
+        une série d’images. Les informations recueillies constituent
+        la matière première de notre travail cartographique.</p>
+
+      <div class="chiffres-grid">
+        <div class="chiffre-card">
+          <h3>Date du vol</h3>
+          <p class="chiffre-valeur">12 Décembre 2026</p>
+        </div>
+        <div class="chiffre-card">
+          <h4>Durée de la mission</h4>
+          <p class="chiffre-valeur">30 minutes</p>
+        </div>
+        <div class="chiffre-card">
+          <h4>Nombre de photographies collectées</h4>
+          <p class="chiffre-valeur">342 clichés HD</p>
+        </div>
+        <div class="chiffre-card">
+          <h4>Points de contrôle relevés au GPS</h4>
+          <p class="chiffre-valeur">5 points GPC</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAITEMENT DES DONNÉES -->
+    <section class="carto-traitement">
       <h2>Traitement des données</h2>
-      <p>Après la collecte, les photographies sont importées dans un
+      <p class="section-sous-titre">Après la collecte, les photographies sont importées dans un
         logiciel de traitement. Elles sont assemblées afin de produire
         une représentation aérienne de la parcelle, notamment une
         orthomosaïque.</p>
-      <ol>
-        <li>01 . Importation des photographies</li>
-        <li>02.Traitement et assemblage des images</li>
-        <li>03 . Génération de l’orthomosaïque</li>
-        <li>04.Vérification du résultat cartographique</li>
+
+      <ol class="etapes-traitement">
+        <li><span>01.</span> Importation des photographies</li>
+        <li><span>02.</span> Traitement et assemblage des images</li>
+        <li><span>03.</span> Génération de l’orthomosaïque</li>
+        <li><span>04.</span> Vérification du résultat cartographique</li>
       </ol>
-      <p>
-      «Les images prennent forme et deviennent un support d’observation du terrain.»
-      </p>
+
+      <blockquote class="citation-encart">
+        « Les images prennent forme et deviennent un support d’observation du terrain. »
+      </blockquote>
     </section>
 
-    <section>
+    <!-- RÉSULTATS DE LA CARTOGRAPHIE -->
+    <section class="carto-resultats">
       <h2>Résultats de la cartographie</h2>
-      <img src="" alt="image">
-      <div>
-        <h3>superficie & détail du calcul</h3>
-        <p>2,45 hectares ( 24500 m2)<br>Calcul par contour vectorisé et géoreférencement </p>
-      </div>
-      <div>
-        <h3>Principaux éléments observables</h3>
-        <p>.Limites de parcelles<br>.Contours précis<br>.Réseaux de drainage</p>
+      <div class="resultats-contenu">
+        <img src="../images/image1nosdomaines.png" alt="Orthomosaïque de la parcelle" class="img-resultat">
+        <div class="resultats-details">
+          <div class="resultat-box">
+            <h3>Superficie & détail du calcul</h3>
+            <p><strong>2,45 hectares (24 500 m²)</strong><br>Calcul par contour vectorisé et géoreférencement</p>
+          </div>
+          <div class="resultat-box">
+            <h3>Principaux éléments observables</h3>
+            <ul>
+              <li>Limites de parcelles</li>
+              <li>Contours précis</li>
+              <li>Réseaux de drainage</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section>
+    <!-- GALERIE ET ANNEXES -->
+    <section class="carto-galerie">
       <h2>Galerie et annexes</h2>
-      <p>Les coulisses de notre mission</p><br>
-      <div>
-        <img src="" alt="image">
+      <p class="section-sous-titre">Les coulisses de notre mission</p>
+
+      <div class="galerie-grid">
+        <div><img src="../images/IMG-drone-page carto.jpg" alt="Coulisses mission 1"></div>
+        <div><img src="../images/image_196c9374.jpg" alt="Coulisses mission 2"></div>
+        <div><img src="../images/drone-avata-2-fly-more-dji page cato.webp" alt="Coulisses mission 3"></div>
+        <div><img src="../images/capteurs-carto.jpg" alt="Coulisses mission 4"></div>
+        <div><img src="../images/image_31d17920.jpg" alt="Coulisses mission 5"></div>
       </div>
-      <div>
-        <img src="" alt="image">
-      </div>
-      <div>
-        <img src="" alt="image">
-      </div>
-      <div>
-        <img src="" alt="image">
-      </div>
-      <div>
-        <img src="" alt="image">
-      </div>
-      <div>
+
+      <div class="encart-blanc conclusion-carto">
         <h3>« Observer aujourd’hui pour mieux comprendre demain. »</h3>
         <p>La cartographie par drone représente une approche complémentaire pour
           l’observation des espaces agricoles. Elle permet de collecter des données
           visuelles et géographiques qui contribuent à une meilleure connaissance
           des parcelles.</p>
-        <button>Découvrir la fosse pédologique →</button>
+        <a href="fosse.html" class="btn-vert">Découvrir la fosse pédologique →</a>
       </div>
     </section>
   </main>
 
   <footer>
-    <section>
-      <div>
-        <img src="../images/Logo.png" alt="logo" width="109" height="71">
-      </div>
-      <div>
-        <h3>CARTODRONE</h3>
-        <p>Innover pour une agriculture durable</p>
-      </div>
-      <div>Suivez-nous :<img src="../images/facebook-black-32px-1796989281974.png" alt="img facebook"><img
-          src="../images/brand-youtube-black-32px-1796989346200.png" alt="img youtube"><img
-          src="../images/linkedin-black-32px-1796989383627.png" alt="img linkedin">
-        <div>
-          <hr>
+    <section class="footer-contenu">
+      <div class="footer-haut">
+        <div class="footer-marque">
+          <img src="../images/Logo.png" alt="logo" width="109" height="71">
+          <div>
+            <h3>CARTODRONE</h3>
+            <p>Innover pour une agriculture durable</p>
+          </div>
+        </div>
+
+        <div class="footer-reseaux">
+          <span>Suivez-nous :</span>
+          <a href="#"><img src="../images/facebook-black-32px-1796989281974.png" alt="img facebook"></a>
+          <a href="#"><img src="../images/brand-youtube-black-32px-1796989346200.png" alt="img youtube"></a>
+          <a href="#"><img src="../images/linkedin-black-32px-1796989383627.png" alt="img linkedin"></a>
         </div>
       </div>
-      <div>
-        <h3>©Décembre 2026 CartoDrone. Tous droits réservés.</h3><br>
-        <p>Digital Farming School </p>
-        <p> LOHOUIN LOU FRESHNELLE MARIE JOVIALE</p>
-      </div>
 
+      <hr>
+
+      <div class="footer-bas">
+        <h3>© Décembre 2026 CartoDrone. Tous droits réservés.</h3>
+        <div class="footer-mentions">
+          <p>Digital Farming School</p>
+          <p>LOHOUIN LOU FRESHNELLE MARIE JOVIALE</p>
+        </div>
+      </div>
     </section>
   </footer>
 </body>
