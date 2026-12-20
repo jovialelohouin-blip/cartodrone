@@ -1,33 +1,30 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description"
-    content="Exploration pédologique à Yamoussoukro : découverte des horizons du sol et prélèvement d'échantillons.">
-  <title>Fosse pédologique — CartoDrone</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Exploration pédologique à Yamoussoukro : découverte des horizons du sol et prélèvement d'échantillons.">
+  <title>Fosse pédologique - CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+<body class="page-fosse">
 
-<body class="body-fosse">
-  <div class="fosse-container">
-
-    <!-- EN-TÊTE -->
-    <header class="fosse-header">
-      <a href="../index.html" class="fosse-logo">
+  <div class="conteneur-page">
+    <!-- Haut de page : logo et menu -->
+    <header class="entete">
+      <a href="../index.html" class="logo">
         <img src="../images/Logo.png" alt="Logo CartoDrone">
         <span>CARTODRONE</span>
       </a>
 
-      <button class="burger-btn" aria-label="Ouvrir le menu" aria-expanded="false">
+      <button type="button" class="bouton-menu" aria-label="Ouvrir le menu" aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>
       </button>
 
-      <nav aria-label="Menu principal" class="main-nav">
+      <nav aria-label="Menu principal" class="menu-principal">
         <ul>
           <li><a href="../index.html">Accueil</a></li>
           <li><a href="cartographie.html">Cartographie</a></li>
@@ -41,206 +38,191 @@
     </header>
 
     <main>
-      <!-- 1. EXPLORATION PÉDOLOGIQUE -->
-      <section class="f-intro">
-        <div class="pill-green-big">EXPLORATION PEDOLOGIQUE</div>
-        <h1>Découvrir ce que <span class="txt-vert">le sol</span> nous révèle.</h1>
-
-        <img src="../images/image2nosdomaines.jpeg" alt="Coupe de la fosse pédologique" class="f-hero-img">
-
-        <p class="f-intro-desc">
-          La fosse pédologique permet d’explorer le sol en profondeur afin d’observer ses différentes couches et de comprendre ses caractéristiques
+      <!-- Section 1 : Titre et photo principale -->
+      <section class="section-intro">
+        <span class="etiquette-verte grande">EXPLORATION PÉDOLOGIQUE</span>
+        <h1>Découvrir ce que <span class="texte-vert">le sol</span> nous révèle.</h1>
+        <img src="../images/image2nosdomaines.jpeg" alt="Coupe de la fosse pédologique" class="image-principale">
+        <p class="texte-intro">
+          La fosse pédologique permet d’explorer le sol en profondeur afin d’observer ses différentes couches et de comprendre ses caractéristiques.
         </p>
       </section>
 
-      <!-- 2. ZONE D'ÉTUDE -->
-      <section class="f-split">
-        <div class="f-col-text">
-          <span class="pill-green">Zone d’étude</span>
-          <h2 class="f-sub">Un terrain ,une histoire à comprendre</h2>
-          <p class="f-body">
+      <!-- Section 2 : Zone d'étude -->
+      <section class="bloc-double">
+        <div class="colonne-texte">
+          <span class="etiquette-verte">Zone d’étude</span>
+          <h2 class="titre-section">Un terrain, une histoire à comprendre</h2>
+          <p class="paragraphe">
             Avant de réaliser la fosse, nous avons identifié une parcelle propice à l’observation du sol.
           </p>
         </div>
-
-        <div class="f-col-media zone-media-wrap">
-          <img src="../images/image1nosdomaines.png" alt="Parcelle Yamoussoukro" class="rounded-square">
-          <span class="badge-yamoussoukro">Yamoussoukro</span>
+        <div class="colonne-image">
+          <img src="../images/image1nosdomaines.png" alt="Parcelle Yamoussoukro" class="image-carree">
+          <span class="badge-ville">Yamoussoukro</span>
         </div>
       </section>
 
-      <!-- 3. ÉQUIPEMENTS -->
-      <section class="f-split">
-        <div class="f-col-text">
-          <span class="pill-green">Equipements</span>
-          <h2 class="f-sub">Des outils pour explorer la terre.</h2>
-          <p class="f-body">
-            Nous avons utilisé du matériel adapté pour creuser, observer et prélever
+      <!-- Section 3 : Équipements -->
+      <section class="bloc-double">
+        <div class="colonne-texte">
+          <span class="etiquette-verte">Équipements</span>
+          <h2 class="titre-section">Des outils pour explorer la terre.</h2>
+          <p class="paragraphe">
+            Nous avons utilisé du matériel adapté pour creuser, observer et prélever.
           </p>
         </div>
-
-        <div class="f-col-media">
-          <!-- Remplace src par ton image d'équipements -->
-          <img src="../images/image_d8f6dae2.jpg" alt="Équipements de terrain" class="rounded-square">
+        <div class="colonne-image">
+          <img src="../images/image_d8f6dae2.jpg" alt="Équipements de terrain" class="image-carree">
         </div>
       </section>
 
-      <!-- 4. SUR LE TERRAIN (2 RANGÉES DE 4 ÉTAPES) -->
-      <section class="f-terrain">
-        <div class="f-terrain-head">
-          <span class="pill-green">Sur le terrain</span>
-          <p class="f-terrain-intro">
+      <!-- Section 4 : Les 8 étapes sur le terrain -->
+      <section class="section-terrain">
+        <div class="entete-terrain">
+          <span class="etiquette-verte">Sur le terrain</span>
+          <p class="sous-texte-terrain">
             Nous avons suivi plusieurs étapes pour réaliser notre fosse pédologique
           </p>
         </div>
 
-        <!-- Rangée 1 -->
-        <div class="terrain-row">
-          <div class="t-step">
-            <img src="../images/icone-choix.png" alt="Choix de l'emplacement" class="t-icon">
+        <!-- Première ligne d'étapes -->
+        <div class="ligne-etapes">
+          <div class="carte-etape">
+            <img src="../images/icone-choix.png" alt="Choix de l'emplacement" class="icone-etape">
             <p>Choix de<br>l’emplacement</p>
           </div>
-          <span class="t-arrow">→</span>
-
-          <div class="t-step">
-            <img src="../images/icone-delimitation.png" alt="Délimitation de la zone" class="t-icon">
+          <span class="fleche" aria-hidden="true">→</span>
+          <div class="carte-etape">
+            <img src="../images/icone-delimitation.png" alt="Délimitation de la zone" class="icone-etape">
             <p>Délimitation<br>de la zone</p>
           </div>
-          <span class="t-arrow">→</span>
-
-          <div class="t-step">
-            <img src="../images/icone-creusement.png" alt="Creusement de la fosse" class="t-icon">
+          <span class="fleche" aria-hidden="true">→</span>
+          <div class="carte-etape">
+            <img src="../images/icone-creusement.png" alt="Creusement de la fosse" class="icone-etape">
             <p>Creusement<br>de la fosse</p>
           </div>
-          <span class="t-arrow">→</span>
-
-          <div class="t-step">
-            <img src="../images/icone-observation.png" alt="Observation du sol" class="t-icon">
+          <span class="fleche" aria-hidden="true">→</span>
+          <div class="carte-etape">
+            <img src="../images/icone-observation.png" alt="Observation du sol" class="icone-etape">
             <p>Observation<br>du sol</p>
           </div>
         </div>
 
-        <!-- Rangée 2 -->
-        <div class="terrain-row">
-          <div class="t-step">
-            <img src="../images/icone-caracteristiques.png" alt="Description des caractéristiques" class="t-icon">
+        <!-- Deuxième ligne d'étapes -->
+        <div class="ligne-etapes">
+          <div class="carte-etape">
+            <img src="../images/icone-caracteristiques.png" alt="Description des caractéristiques" class="icone-etape">
             <p>Description des<br>caractéristiques<br>du sol</p>
           </div>
-          <span class="t-arrow">→</span>
-
-          <div class="t-step">
-            <img src="../images/icone-prelevement.png" alt="Prélèvement des échantillons" class="t-icon">
+          <span class="fleche" aria-hidden="true">→</span>
+          <div class="carte-etape">
+            <img src="../images/icone-prelevement.png" alt="Prélèvement des échantillons" class="icone-etape">
             <p>Prélèvement des<br>échantillons</p>
           </div>
-          <span class="t-arrow">→</span>
-
-          <div class="t-step">
-            <img src="../images/icone-profil.png" alt="Description du profil" class="t-icon">
+          <span class="fleche" aria-hidden="true">→</span>
+          <div class="carte-etape">
+            <img src="../images/icone-profil.png" alt="Description du profil" class="icone-etape">
             <p>Description du<br>profil</p>
           </div>
-          <span class="t-arrow">→</span>
-
-          <div class="t-step">
-            <img src="../images/icone-rebouchage.png" alt="Rebouchage de la fosse" class="t-icon">
+          <span class="fleche" aria-hidden="true">→</span>
+          <div class="carte-etape">
+            <img src="../images/icone-rebouchage.png" alt="Rebouchage de la fosse" class="icone-etape">
             <p>Rebouchage<br>de la fosse</p>
           </div>
         </div>
       </section>
 
-      <!-- 5. OBSERVATION DU PROFIL (IMAGE À GAUCHE, TEXTE À DROITE) -->
-      <section class="f-split f-profil-row">
-        <div class="f-col-media-left">
-          <img src="../images/image2nosdomaines.jpeg" alt="Profil des horizons du sol" class="img-profil-left">
+      <!-- Section 5 : Observation du profil (image à gauche, texte à droite) -->
+      <section class="bloc-double bloc-profil">
+        <div class="colonne-image">
+          <img src="../images/image2nosdomaines.jpeg" alt="Profil des horizons du sol" class="image-carree">
         </div>
-
-        <div class="f-col-text center-align">
-          <span class="pill-green">Observation du profil</span>
-          <h2 class="f-sub">Chaque horizon possède ses particularités</h2>
-          <p class="f-body">
-            Nous avons identifié plusieurs couches du sol (horizons ),chacune a ses caractéristiques.
+        <div class="colonne-texte texte-centre">
+          <span class="etiquette-verte">Observation du profil</span>
+          <h2 class="titre-section">Chaque horizon possède ses particularités</h2>
+          <p class="paragraphe">
+            Nous avons identifié plusieurs couches du sol (horizons), chacune a ses caractéristiques.
           </p>
-          <a href="#details-horizons" class="btn-dark-green">Voir les détails →</a>
+          <a href="#details-horizons" class="bouton-vert">Voir les détails →</a>
         </div>
       </section>
 
-      <!-- TABLEAU DES HORIZONS (DÉTAILS) -->
-      <section id="details-horizons" class="f-table-section">
-        <table class="table-horizons">
+      <!-- Tableau des horizons (s'ouvre au clic sur Voir les détails) -->
+      <section id="details-horizons" class="section-tableau">
+        <table class="tableau-horizons">
           <thead>
             <tr>
               <th>Horizons</th>
-              <th>Epaisseur</th>
+              <th>Épaisseur</th>
               <th>Couleur</th>
-              <th>structure</th>
+              <th>Structure</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td><strong>AP</strong></td>
               <td>0 - 3 cm</td>
-              <td></td>
-              <td></td>
+              <td>—</td>
+              <td>—</td>
             </tr>
             <tr>
               <td><strong>A1</strong></td>
-              <td>3 - 37/38cm</td>
-              <td>5yr 5/2 Rouge gris</td>
-              <td></td>
+              <td>3 - 37/38 cm</td>
+              <td>5YR 5/2 Rouge gris</td>
+              <td>—</td>
             </tr>
             <tr>
               <td><strong>AB</strong></td>
-              <td>37/38-61cm</td>
-              <td></td>
-              <td></td>
+              <td>37/38 - 61 cm</td>
+              <td>—</td>
+              <td>—</td>
             </tr>
             <tr>
               <td><strong>B</strong></td>
-              <td>61- 111 cm</td>
-              <td>5yr 4/6 Yellow red</td>
-              <td></td>
+              <td>61 - 111 cm</td>
+              <td>5YR 4/6 Yellow red</td>
+              <td>—</td>
             </tr>
           </tbody>
         </table>
       </section>
 
-      <!-- 6. DU TERRAIN AU LABORATOIRE -->
-      <section class="f-split">
-        <div class="f-col-text">
-          <span class="pill-green">Du terrain au laboratoire</span>
-          <h2 class="f-sub">Prélever pour mieux connaître le sol.</h2>
-          <p class="f-body">
+      <!-- Section 6 : Du terrain au laboratoire -->
+      <section class="bloc-double">
+        <div class="colonne-texte">
+          <span class="etiquette-verte">Du terrain au laboratoire</span>
+          <h2 class="titre-section">Prélever pour mieux connaître le sol.</h2>
+          <p class="paragraphe">
             Des échantillons ont été prélevés pour une analyse plus approfondie.
           </p>
-          <a href="analyses.html" class="btn-dark-green">Voir les échantillons→</a>
+          <a href="analyses.html" class="bouton-vert">Voir les échantillons →</a>
         </div>
-
-        <div class="f-col-media">
-          <!-- Remplace src par ta photo d'échantillons en laboratoire -->
-          <img src="../images/image3nosdomaines.png" alt="Échantillons de sol" class="rounded-square">
+        <div class="colonne-image">
+          <img src="../images/image3nosdomaines.png" alt="Échantillons de sol" class="image-carree">
         </div>
       </section>
 
-      <!-- 7. BANNIÈRE FINALE OVALE -->
-      <section class="f-banner-end">
-        <div class="oval-banner">
+      <!-- Section 7 : Bannière finale arrondie avec photo -->
+      <section class="section-banniere">
+        <div class="banniere-image">
           <p>Comprendre le sol pour mieux valoriser la terre.</p>
-          <a href="analyses.html" class="btn-white-pill">Découvrir les analyses du sol →</a>
+          <a href="analyses.html" class="bouton-blanc">Découvrir les analyses du sol →</a>
         </div>
       </section>
     </main>
 
-    <!-- FOOTER EXACT -->
-    <footer class="fosse-footer">
-      <div class="ff-top">
-        <div class="ff-brand">
+    <!-- Pied de page gris -->
+    <footer class="pied-page">
+      <div class="pied-haut">
+        <div class="pied-logo">
           <img src="../images/Logo.png" alt="Logo CartoDrone">
           <div>
             <strong>CARTODRONE</strong>
             <span>Innover pour une agriculture durable</span>
           </div>
         </div>
-
-        <div class="ff-social">
+        <div class="pied-reseaux">
           <span>Suivez-nous :</span>
           <a href="#"><img src="../images/facebook-black-32px-1796989281974.png" alt="Facebook"></a>
           <a href="#"><img src="../images/brand-youtube-black-32px-1796989346200.png" alt="YouTube"></a>
@@ -248,18 +230,17 @@
         </div>
       </div>
 
-      <hr class="ff-line">
+      <hr class="trait-pied">
 
-      <div class="ff-bottom">
-        <p class="ff-copy">© 2026 CartoDrone. Tous droits réservés.</p>
-        <div class="ff-credits">
+      <div class="pied-bas">
+        <p>© 2026 CartoDrone. Tous droits réservés.</p>
+        <div class="pied-credits">
           <span>Digital Farming School</span>
           <span>LOHOUIN LOU FRESHNELLE MARIE JOVIALE</span>
         </div>
       </div>
     </footer>
-
   </div>
-</body>
 
+</body>
 </html>

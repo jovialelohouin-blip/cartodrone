@@ -2,62 +2,158 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Contactez l'auteur du projet CartoDrone pour une question ou une demande de conseil.">
-  <title>Contact — CartoDrone</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contactez l'équipe CartoDrone par email, téléphone ou via notre formulaire en ligne.">
+  <title>Contact - CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
-<body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+<body class="page-contact">
 
-  <main>
-    <h1>Contact</h1>
+  <div class="conteneur-page">
+    <!-- Haut de page : logo et menu -->
+    <header class="entete">
+      <a href="../index.html" class="logo">
+        <img src="../images/Logo.png" alt="Logo CartoDrone">
+        <span>CARTODRONE</span>
+      </a>
 
-    <!-- TODO :
-      Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
-      ajoutez des champs utiles aux visiteurs (profil, objet de la demande,
-      culture concernée…). Chaque champ a son <label>. La validation et les
-      messages sont gérés en JavaScript (section FORMULAIRE DE CONTACT de js/script.js).
-    -->
-  </main>
+      <button type="button" class="bouton-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-  <footer>
- <section>
-      <div>
-        <img src="../images/Logo.png" alt="logo" width="109" height="71">
-      </div>
-      <div>
-        <h3>CARTODRONE</h3>
-        <p>Innover pour une agriculture durable</p>
-      </div>
-      <div>Suivez-nous :<img src="../images/facebook-black-32px-1796989281974.png" alt="img facebook"><img
-          src="../images/brand-youtube-black-32px-1796989346200.png" alt="img youtube"><img
-          src="../images/linkedin-black-32px-1796989383627.png" alt="img linkedin">
-        <div>
-          <hr>
+      <nav aria-label="Menu principal" class="menu-principal">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="cartographie.html">Cartographie</a></li>
+          <li><a href="fosse.html">Fosse pédologique</a></li>
+          <li><a href="analyses.html">Analyses du sol</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Section 1 : Introduction contact -->
+      <section class="intro-contact">
+        <div class="texte-intro-contact">
+          <span class="pastille-verte">Restons en contact</span>
+          <h1>Une question ? Parlons-en !</h1>
+          <p>
+            Vous souhaitez en savoir davantage sur CartoDrone, son fonctionnement ou ses différents domaines d’intervention ? Nous serons ravis d’échanger avec vous.
+          </p>
+          <a href="#formulaire-contact" class="bouton-contour">Nous écrire ↓</a>
+        </div>
+
+        <div class="image-intro-contact">
+          <img src="../images/image-contact.jpg" alt="Ordinateur portable sur un bureau" class="photo-contact">
+        </div>
+      </section>
+
+      <!-- Section 2 : Coordonnées rapides -->
+      <section class="section-coordonnees">
+        <h2>Retrouvez-nous facilement.</h2>
+
+        <div class="grille-coordonnees">
+          <div class="carte-info">
+            <h3>E-mail</h3>
+            <p><a href="mailto:jovialelohouin@gmail.com">jovialelohouin@gmail.com</a></p>
+          </div>
+
+          <div class="carte-info">
+            <h3>Téléphone</h3>
+            <p><a href="tel:+2250703474781">+2250703474781</a></p>
+          </div>
+
+          <div class="carte-info">
+            <h3>Localisation</h3>
+            <p>Yamoussoukro, Côte d’Ivoire</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3 : Formulaire de contact -->
+      <section id="formulaire-contact" class="section-formulaire">
+        <div class="carte-formulaire">
+          <span class="pastille-verte">Écrivez-nous</span>
+          <h2>Envoyez-nous un message.</h2>
+
+          <form id="form-contact" class="formulaire-contact">
+            <div class="champ-pilule">
+              <span class="icone-champ" aria-hidden="true">👤</span>
+              <input type="text" name="nom" placeholder="Nom et prénoms" required>
+            </div>
+
+            <div class="champ-pilule">
+              <span class="icone-champ" aria-hidden="true">✉️</span>
+              <input type="email" name="email" placeholder="Adresse Email" required>
+            </div>
+
+            <div class="champ-pilule">
+              <span class="icone-champ" aria-hidden="true">📞</span>
+              <input type="tel" name="telephone" placeholder="Numéro de téléphone">
+            </div>
+
+            <div class="ligne-objet">
+              <label for="objet">Objet :</label>
+              <input type="text" id="objet" name="objet" required>
+            </div>
+
+            <div class="champ-message">
+              <textarea name="message" rows="5" placeholder="Votre message..." required></textarea>
+            </div>
+
+            <button type="submit" class="bouton-envoyer">Envoyer mon message →</button>
+
+            <p id="retour-formulaire" class="message-retour" aria-live="polite"></p>
+          </form>
+
+          <p class="note-merci">Merci de votre intérêt pour CartoDrone.</p>
+        </div>
+      </section>
+
+      <!-- Section 4 : Bannière finale -->
+      <section class="section-banniere-contact">
+        <div class="banniere-culture">
+          <p>Ensemble, faisons évoluer l’agriculture grâce au numérique.</p>
+          <a href="a-propos.html" class="bouton-vert-fonce">Découvrir CartoDrone →</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="pied-page">
+      <div class="pied-haut">
+        <div class="pied-logo">
+          <img src="../images/Logo.png" alt="Logo CartoDrone">
+          <div>
+            <strong>CARTODRONE</strong>
+            <span>Innover pour une agriculture durable</span>
+          </div>
+        </div>
+        <div class="pied-reseaux">
+          <span>Suivez-nous :</span>
+          <a href="#"><img src="../images/facebook-black-32px-1796989281974.png" alt="Facebook"></a>
+          <a href="#"><img src="../images/brand-youtube-black-32px-1796989346200.png" alt="YouTube"></a>
+          <a href="#"><img src="../images/linkedin-black-32px-1796989383627.png" alt="LinkedIn"></a>
         </div>
       </div>
-      <div>
-        <h3>©Décembre 2026 CartoDrone. Tous droits réservés.</h3><br>
-        <p>Digital Farming School </p>
-        <p> LOHOUIN LOU FRESHNELLE MARIE JOVIALE</p>
-      </div>
 
-    </section>  </footer>
+      <hr class="trait-pied">
+
+      <div class="pied-bas">
+        <p>© 2026 CartoDrone. Tous droits réservés.</p>
+        <div class="pied-credits">
+          <span>Digital Farming School</span>
+          <span>LOHOUIN LOU FRESHNELLE MARIE JOVIALE</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
 </body>
 </html>

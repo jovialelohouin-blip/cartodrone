@@ -2,63 +2,175 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Le projet CartoDrone : contexte, auteur, partenaires, sources et crédits.">
-  <title>À propos — CartoDrone</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="À propos de CartoDrone : l'histoire, la vision et la conceptrice du projet numérique agricole.">
+  <title>À propos - CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
-<body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html" aria-current="page">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+<body class="page-apropos">
 
-  <main>
-    <h1>Comprendre ce que  
-cache notre sol.
-</h1>
+  <div class="conteneur-page">
+    <!-- Haut de page : logo et menu -->
+    <header class="entete">
+      <a href="../index.html" class="logo">
+        <img src="../images/Logo.png" alt="Logo CartoDrone">
+        <span>CARTODRONE</span>
+      </a>
 
-    <!-- TODO :
-      Présentez-vous, le contexte du projet (formation, cours de pédologie),
-      les partenaires du terrain, les sources de vos données et les crédits
-      des images et des vidéos.
-    -->
-  </main>
+      <button type="button" class="bouton-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-  <footer>
- <section>
-      <div>
-        <img src="../images/Logo.png" alt="logo" width="109" height="71">
-      </div>
-      <div>
-        <h3>CARTODRONE</h3>
-        <p>Innover pour une agriculture durable</p>
-      </div>
-      <div>Suivez-nous :<img src="../images/facebook-black-32px-1796989281974.png" alt="img facebook"><img
-          src="../images/brand-youtube-black-32px-1796989346200.png" alt="img youtube"><img
-          src="../images/linkedin-black-32px-1796989383627.png" alt="img linkedin">
-        <div>
-          <hr>
+      <nav aria-label="Menu principal" class="menu-principal">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="cartographie.html">Cartographie</a></li>
+          <li><a href="fosse.html">Fosse pédologique</a></li>
+          <li><a href="analyses.html">Analyses du sol</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html" aria-current="page">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Section 1 : À propos de CartoDrone -->
+      <section class="section-apropos">
+        <div class="haut-apropos">
+          <div class="bloc-titre-apropos">
+            <span class="pastille-verte">À PROPOS DE CARTODRONE</span>
+            <h1>CartoDrone, explorer les sols pour mieux cultiver.</h1>
+          </div>
+          <div class="bloc-photo-drone">
+            <img src="../images/imagecartopourquoi.png" alt="Drone agricole au-dessus d'une parcelle" class="photo-arrondie">
+          </div>
+        </div>
+
+        <p class="texte-intro-apropos">
+          CartoDrone est un projet qui combine les technologies numériques et les connaissances agricoles pour mieux observer, comprendre et valoriser les sols, afin d’accompagner des décisions agricoles plus éclairées.
+        </p>
+      </section>
+
+      <hr class="trait-separation">
+
+      <!-- Section 2 : Notre histoire -->
+      <section class="section-histoire">
+        <div class="entete-centre">
+          <span class="pastille-verte">NOTRE HISTOIRE</span>
+        </div>
+
+        <div class="contenu-histoire">
+          <div class="colonne-photo-histoire">
+            <img src="../images/image1nosdomaines.png" alt="Parcelle agricole cultivée" class="photo-histoire">
+          </div>
+          <div class="colonne-texte-histoire">
+            <h2>Comment est né CartoDrone ?</h2>
+            <p>
+              CartoDrone est né dans le cadre de la Digital Farming School, un programme qui encourage l’utilisation des technologies numériques dans le domaine agricole.
+            </p>
+            <p>
+              Le projet s’intéresse à trois domaines essentiels : la cartographie par drone, l’observation pédologique et l’analyse du sol. L’objectif est de rendre les informations agricoles plus accessibles et d’aider à mieux comprendre les parcelles.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <hr class="trait-separation">
+
+      <!-- Section 3 : Notre vision -->
+      <section class="section-vision">
+        <div class="entete-centre">
+          <span class="pastille-verte">NOTRE VISION</span>
+          <h2>Observer. Comprendre. Accompagner.</h2>
+        </div>
+
+        <div class="grille-vision">
+          <div class="carte-vision">
+            <img src="../images/image_c048b207.jpg" alt="Observer par drone" class="photo-ronde">
+            <h3>Observer</h3>
+            <p>Explorer les parcelles grâce à la cartographie aérienne par drone.</p>
+          </div>
+
+          <div class="carte-vision">
+            <img src="../images/image2nosdomaines.jpeg" alt="Comprendre les couches du sol" class="photo-ronde">
+            <h3>Comprendre</h3>
+            <p>Découvrir les caractéristiques et les différentes couches du sol.</p>
+          </div>
+
+          <div class="carte-vision">
+            <img src="../images/image3nosdomaines.png" alt="Accompagner les choix agricoles" class="photo-ronde">
+            <h3>Accompagner</h3>
+            <p>Fournir des informations utiles pour mieux orienter les choix agricoles.</p>
+          </div>
+        </div>
+      </section>
+
+      <hr class="trait-separation">
+
+      <!-- Section 4 : La conceptrice -->
+      <section class="section-conceptrice">
+        <div class="entete-centre">
+          <span class="pastille-verte">LA CONCEPTRICE</span>
+        </div>
+
+        <div class="contenu-conceptrice">
+          <div class="colonne-portrait">
+            <img src="../images/portrait-conceptrice.jpg" alt="Portrait de Lohouin Lou Freshnelle Marie Joviale" class="photo-portrait">
+          </div>
+          <div class="colonne-bio">
+            <p>
+              Je suis développeuse d’applications et apprenante à la Digital Farming School.
+            </p>
+            <p>
+              À travers CartoDrone, je mets en pratique mes compétences en informatique pour explorer les possibilités du numérique dans le secteur agricole.
+            </p>
+            <p>
+              Ce projet représente pour moi une occasion d’apprendre, d’innover et de contribuer à la transformation digitale de l’agriculture.
+            </p>
+          </div>
+        </div>
+
+        <div class="encart-identite">
+          <strong>Lohouin Lou Freshnelle Marie Joviale</strong>
+          <span>Développeuse d’applications</span>
+          <span>Digital Farming School</span>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="pied-page">
+      <div class="pied-haut">
+        <div class="pied-logo">
+          <img src="../images/Logo.png" alt="Logo CartoDrone">
+          <div>
+            <strong>CARTODRONE</strong>
+            <span>Innover pour une agriculture durable</span>
+          </div>
+        </div>
+        <div class="pied-reseaux">
+          <span>Suivez-nous :</span>
+          <a href="#"><img src="../images/facebook-black-32px-1796989281974.png" alt="Facebook"></a>
+          <a href="#"><img src="../images/brand-youtube-black-32px-1796989346200.png" alt="YouTube"></a>
+          <a href="#"><img src="../images/linkedin-black-32px-1796989383627.png" alt="LinkedIn"></a>
         </div>
       </div>
-      <div>
-        <h3>©Décembre 2026 CartoDrone. Tous droits réservés.</h3><br>
-        <p>Digital Farming School </p>
-        <p> LOHOUIN LOU FRESHNELLE MARIE JOVIALE</p>
-      </div>
 
-    </section>  </footer>
+      <hr class="trait-pied">
+
+      <div class="pied-bas">
+        <p>© 2026 CartoDrone. Tous droits réservés.</p>
+        <div class="pied-credits">
+          <span>Digital Farming School</span>
+          <span>LOHOUIN LOU FRESHNELLE MARIE JOVIALE</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
 </body>
 </html>

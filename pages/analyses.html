@@ -2,63 +2,308 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Résultats et interprétation des analyses physico-chimiques du sol de la parcelle : pH, azote, phosphore, potassium, matière organique.">
-  <title>Analyses du sol — CartoDrone</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Analyses physico-chimiques du sol : paramètres mesurés, résultats du terrain, conversion en kg/ha et ressources pédagogiques.">
+  <title>Analyses du sol - CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
-<body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html" aria-current="page">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+<body class="page-analyses">
 
-  <main>
-    <h1>Analyses du sol</h1>
+  <div class="conteneur-page">
+    <!-- Haut de page : logo et menu -->
+    <header class="entete">
+      <a href="../index.html" class="logo">
+        <img src="../images/Logo.png" alt="Logo CartoDrone">
+        <span>CARTODRONE</span>
+      </a>
 
-    <!-- TODO :
-      Présentez les analyses physico-chimiques de vos échantillons (pH, azote,
-      phosphore, potassium, matière organique…) : méthode, résultats, interprétation.
-      Ajoutez au moins un lien vers une ressource web fiable.
-      Ces résultats sont aussi ceux de analyseSol dans js/donnees.js.
-    -->
-  </main>
+      <button type="button" class="bouton-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-  <footer>
- <section>
-      <div>
-        <img src="../images/Logo.png" alt="logo" width="109" height="71">
-      </div>
-      <div>
-        <h3>CARTODRONE</h3>
-        <p>Innover pour une agriculture durable</p>
-      </div>
-      <div>Suivez-nous :<img src="../images/facebook-black-32px-1796989281974.png" alt="img facebook"><img
-          src="../images/brand-youtube-black-32px-1796989346200.png" alt="img youtube"><img
-          src="../images/linkedin-black-32px-1796989383627.png" alt="img linkedin">
-        <div>
-          <hr>
+      <nav aria-label="Menu principal" class="menu-principal">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="cartographie.html">Cartographie</a></li>
+          <li><a href="fosse.html">Fosse pédologique</a></li>
+          <li><a href="analyses.html" aria-current="page">Analyses du sol</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Section 1 : Introduction -->
+      <section class="intro-analyses">
+        <h1 class="titre-ocre">Comprendre ce que cache notre sol.</h1>
+
+        <div class="cadre-image-intro">
+          <img src="../images/image3nosdomaines.png" alt="Échantillons et analyse du sol" class="image-banniere-analyses">
+        </div>
+
+        <div class="texte-intro-analyses">
+          <p>L’analyse du sol permet de connaître ses propriétés physiques et chimiques.</p>
+          <p>Elle aide à identifier les éléments nutritifs présents, à repérer d’éventuelles insuffisances et à mieux orienter les choix de cultures.</p>
+          <p>Découvrons les principaux paramètres utilisés pour évaluer la qualité d’un sol.</p>
+        </div>
+
+        <a href="#parametres-sol" class="bouton-vert-fonce">Découvrir les paramètres ↓</a>
+      </section>
+
+      <!-- Section 2 : Les 6 paramètres du sol -->
+      <section id="parametres-sol" class="section-parametres">
+        <h2 class="titre-rouge">Que nous apprend l’analyse du sol ?</h2>
+        <p class="sous-titre-parametres">
+          L’analyse physico-chimique permet d’étudier plusieurs caractéristiques du sol. Chaque paramètre apporte une information utile pour comprendre sa composition et son potentiel agricole.
+        </p>
+
+        <div class="liste-parametres">
+          <div class="item-parametre">
+            <h3>01 - pH de l’eau</h3>
+            <p>Indique si le sol est acide, neutre ou alcalin.</p>
+          </div>
+
+          <div class="item-parametre">
+            <h3>02 - Azote</h3>
+            <p>Élément nutritif essentiel au développement des plantes, notamment à la croissance des feuilles.</p>
+          </div>
+
+          <div class="item-parametre">
+            <h3>03 - Phosphore assimilable</h3>
+            <p>Contribue notamment au développement des racines et à la croissance de la plante.</p>
+          </div>
+
+          <div class="item-parametre">
+            <h3>04 - Potassium échangeable</h3>
+            <p>Participe au fonctionnement de la plante et à sa résistance aux contraintes.</p>
+          </div>
+
+          <div class="item-parametre">
+            <h3>05 - Carbone organique / matière organique</h3>
+            <p>Renseigne sur la matière organique présente dans le sol et contribue à sa fertilité.</p>
+          </div>
+
+          <div class="item-parametre">
+            <h3>06 - Texture (granulométrie)</h3>
+            <p>Permet de connaître les proportions de sable, de limon et d’argile dans le sol.</p>
+          </div>
+        </div>
+
+        <div class="illustration-texture">
+          <img src="../images/texture-sol.png" alt="Illustration sable, limon, argile et plante" class="image-texture">
+        </div>
+      </section>
+
+      <!-- Section 3 : Résultats du terrain -->
+      <section class="section-resultats">
+        <h2 class="titre-rouge">Résultats du terrain</h2>
+        <p class="texte-resultats">
+          Les échantillons prélevés sur la parcelle ont pour objectif de déterminer les caractéristiques physico-chimiques du sol. Les résultats permettent de mieux comprendre sa composition et d’orienter les décisions agricoles.
+        </p>
+
+        <div class="conteneur-tableau">
+          <table class="tableau-analyses">
+            <thead>
+              <tr>
+                <th>Paramètre</th>
+                <th>Valeur</th>
+                <th>Unité</th>
+                <th>Interprétation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>pH eau</strong></td>
+                <td contenteditable="true" class="cellule-saisie"></td>
+                <td>—</td>
+                <td contenteditable="true" class="cellule-saisie"></td>
+              </tr>
+              <tr>
+                <td><strong>Azote</strong></td>
+                <td contenteditable="true" class="cellule-saisie"></td>
+                <td>% ou g/kg</td>
+                <td contenteditable="true" class="cellule-saisie"></td>
+              </tr>
+              <tr>
+                <td><strong>Phosphore assimilable</strong></td>
+                <td contenteditable="true" class="cellule-saisie"></td>
+                <td>ppm / mg/kg</td>
+                <td contenteditable="true" class="cellule-saisie"></td>
+              </tr>
+              <tr>
+                <td><strong>Potassium échangeable</strong></td>
+                <td contenteditable="true" class="cellule-saisie"></td>
+                <td>cmol/kg</td>
+                <td contenteditable="true" class="cellule-saisie"></td>
+              </tr>
+              <tr>
+                <td><strong>Carbone organique / matière organique</strong></td>
+                <td contenteditable="true" class="cellule-saisie"></td>
+                <td>%</td>
+                <td contenteditable="true" class="cellule-saisie"></td>
+              </tr>
+              <tr>
+                <td><strong>Texture (granulométrie)</strong></td>
+                <td contenteditable="true" class="cellule-saisie"></td>
+                <td>%</td>
+                <td contenteditable="true" class="cellule-saisie"></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section 4 : De l'analyse terrain au résultat (Conversion en kg/ha) -->
+      <section class="section-conversion">
+        <p class="surtitre-conversion">De l’analyse terrain au résultat</p>
+        <h2 class="titre-rouge">Comment transformer les résultats en kg/ha ?</h2>
+        <p class="texte-conversion">
+          Pour utiliser les résultats des analyses dans l’outil de recommandation, certaines données doivent être converties en kilogrammes par hectare (kg/ha).
+        </p>
+        <p class="sous-texte-etapes">Le rapport prévoit quatre étapes :</p>
+
+        <div class="chaine-conversion">
+          <span>Profondeur</span>
+          <span class="fleche-conv">→</span>
+          <span>Densité apparente</span>
+          <span class="fleche-conv">→</span>
+          <span>Masse de terre / ha</span>
+          <span class="fleche-conv">→</span>
+          <span>Conversion des éléments</span>
+        </div>
+
+        <div class="bloc-pourquoi-convertir">
+          <div class="colonne-explication-conv">
+            <span class="etiquette-verte">Pourquoi convertir les résultats ?</span>
+            <p>
+              Les résultats des analyses doivent être exprimés dans une unité adaptée pour être utilisés dans l’outil de recommandation des cultures.
+            </p>
+            <p>
+              Cette conversion permet de passer des résultats de laboratoire aux quantités d’éléments nutritifs rapportées à un hectare de sol.
+            </p>
+          </div>
+          <div class="colonne-photo-profil">
+            <img src="../images/image2nosdomaines.jpeg" alt="Photo profil du sol" class="image-profil-conv">
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5 : Que nous révèle notre sol ? (Schéma autour du cercle) -->
+      <section class="section-schema-sol">
+        <h2 class="titre-rouge">Que nous révèle notre sol ?</h2>
+        <p class="texte-schema">
+          L’observation du sol permet de mieux comprendre ses caractéristiques, d’identifier ses qualités et ses éventuelles contraintes afin d’orienter les pratiques agricoles.
+        </p>
+
+        <div class="schema-autour-sol">
+          <!-- Bulle 1 en haut -->
+          <div class="bulle-verte bulle-haut">
+            <h3>01. Les atouts du sol</h3>
+            <p>Observe les caractéristiques qui peuvent favoriser le développement des cultures.</p>
+          </div>
+
+          <div class="ligne-milieu-schema">
+            <!-- Cercle central -->
+            <div class="cercle-coupe-sol">
+              <img src="../images/image2nosdomaines.jpeg" alt="Coupe du sol montrant les différents horizons">
+            </div>
+
+            <!-- Bulle 2 verticale à droite -->
+            <div class="bulle-verte bulle-droite">
+              <h3>02. Les contraintes du sol</h3>
+              <p>Mettre en évidence les éléments à améliorer (compacité, faible profondeur, manque d’éléments, etc.).</p>
+            </div>
+          </div>
+
+          <!-- Bulle 3 en bas -->
+          <div class="bulle-verte bulle-bas">
+            <h3>03. Les pistes d’amélioration</h3>
+            <p>Présenter les solutions qui peuvent contribuer à améliorer la qualité du sol.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6 : Pour approfondir vos connaissances -->
+      <section class="section-ressources">
+        <h2 class="titre-ressources">« Pour approfondir vos connaissances »</h2>
+        <p class="intro-ressources">
+          Découvrez des ressources utiles pour mieux comprendre les caractéristiques du sol et son importance dans la production agricole.
+        </p>
+
+        <div class="liste-ressources">
+          <article class="carte-ressource">
+            <h3 class="titre-rouge-petit">Comprendre les types de sols</h3>
+            <img src="../images/types-sols.jpg" alt="Différentes textures de sol" class="image-ressource">
+            <p>Découvrir les différentes textures et leurs caractéristiques.</p>
+            <a href="https://fao.org" target="_blank" rel="noopener noreferrer" class="bouton-vert-fonce">Consulter la ressource →</a>
+          </article>
+
+          <article class="carte-ressource">
+            <h3 class="titre-rouge-petit">Connaître la fertilité du sol</h3>
+            <img src="../images/fertilite-sol.jpg" alt="Sol fertile avec une plante" class="image-ressource">
+            <p>Comprendre les éléments qui influencent la croissance des cultures.</p>
+            <a href="https://fao.org" target="_blank" rel="noopener noreferrer" class="bouton-vert-fonce">Consulter la ressource →</a>
+          </article>
+
+          <article class="carte-ressource">
+            <h3 class="titre-rouge-petit">Observer les horizons du sol</h3>
+            <img src="../images/image2nosdomaines.jpeg" alt="Profil de sol en coupe" class="image-ressource">
+            <p>Apprendre à reconnaître les différentes couches du sol.</p>
+            <a href="fosse.html" class="bouton-vert-fonce">Consulter la ressource →</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 7 : L'analyse du sol en vidéo -->
+      <section class="section-video">
+        <h2 class="titre-ocre">L’analyse du sol en vidéo</h2>
+        <p class="texte-video">
+          Découvrez les principales étapes de l’observation et de l’analyse du sol à travers une capsule pédagogique réalisée par notre équipe.
+        </p>
+
+        <div class="cadre-video">
+          <video controls poster="../images/image2nosdomaines.jpeg" class="lecteur-video">
+            <source src="../videos/analyse-sol.mp4" type="video/mp4">
+            Votre navigateur ne prend pas en charge la lecture de vidéos.
+          </video>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="pied-page">
+      <div class="pied-haut">
+        <div class="pied-logo">
+          <img src="../images/Logo.png" alt="Logo CartoDrone">
+          <div>
+            <strong>CARTODRONE</strong>
+            <span>Innover pour une agriculture durable</span>
+          </div>
+        </div>
+        <div class="pied-reseaux">
+          <span>Suivez-nous :</span>
+          <a href="#"><img src="../images/facebook-black-32px-1796989281974.png" alt="Facebook"></a>
+          <a href="#"><img src="../images/brand-youtube-black-32px-1796989346200.png" alt="YouTube"></a>
+          <a href="#"><img src="../images/linkedin-black-32px-1796989383627.png" alt="LinkedIn"></a>
         </div>
       </div>
-      <div>
-        <h3>©Décembre 2026 CartoDrone. Tous droits réservés.</h3><br>
-        <p>Digital Farming School </p>
-        <p> LOHOUIN LOU FRESHNELLE MARIE JOVIALE</p>
-      </div>
-      
 
-    </section>  </footer>
+      <hr class="trait-pied">
+
+      <div class="pied-bas">
+        <p>© 2026 CartoDrone. Tous droits réservés.</p>
+        <div class="pied-credits">
+          <span>Digital Farming School</span>
+          <span>LOHOUIN LOU FRESHNELLE MARIE JOVIALE</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
 </body>
 </html>

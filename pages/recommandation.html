@@ -2,64 +2,316 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Choisissez une culture : l'outil indique si elle peut réussir sur ce sol et quelles quantités d'éléments ajouter.">
-  <title>Recommandation — CartoDrone</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Outil de recommandation agricole CartoDrone : localisez votre parcelle, choisissez votre culture et analysez la compatibilité de votre sol.">
+  <title>Recommandation - CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
-  <script src="../js/donnees.js" defer></script>
   <script src="../js/script.js" defer></script>
 </head>
-<body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html" aria-current="page">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+<body class="page-recommandation">
 
-  <main>
-    <h1>Outil de recommandation de cultures</h1>
-
-    <!-- TODO :
-      L'utilisateur choisit une culture. La page lui indique :
-      - si la culture peut réussir ou non dans les conditions actuelles du sol ;
-      - les quantités de chaque élément à ajouter (par hectare et pour la parcelle).
-      Les données sont dans js/donnees.js (chargé avant script.js, voir le <head>),
-      la logique dans js/script.js, section OUTIL DE RECOMMANDATION.
-    -->
-  </main>
-
-  <footer>
- <section>
-      <div>
-        <img src="../images/Logo.png" alt="logo" width="109" height="71">
-      </div>
-      <div>
-        <h3>CARTODRONE</h3>
-        <p>Innover pour une agriculture durable</p>
-      </div>
-      <div>Suivez-nous :<img src="../images/facebook-black-32px-1796989281974.png" alt="img facebook"><img
-          src="../images/brand-youtube-black-32px-1796989346200.png" alt="img youtube"><img
-          src="../images/linkedin-black-32px-1796989383627.png" alt="img linkedin">
+  <div class="conteneur-page">
+    <!-- En-tête de navigation -->
+    <header class="entete-reco">
+      <a href="../index.html" class="logo-reco">
+        <img src="../images/Logo.png" alt="Logo CartoDrone">
         <div>
-          <hr>
+          <strong>CARTODRONE</strong>
+          <span>Innover pour une agriculture durable</span>
+        </div>
+      </a>
+
+      <nav aria-label="Menu principal" class="menu-reco">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="cartographie.html">Cartographie</a></li>
+          <li><a href="fosse.html">Fosse pédologique</a></li>
+          <li><a href="analyses.html">Analyses du sol</a></li>
+          <li><a href="recommandation.html" class="lien-actif" aria-current="page">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="bouton-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <!-- Bannière d'en-tête avec drone et champ -->
+      <section class="banniere-reco">
+        <div class="contenu-banniere-reco">
+          <span class="badge-banniere">★ Recommandation</span>
+          <h1>Recevez des conseils agricoles personnalisés</h1>
+          <p>
+            Identifiez votre parcelle, choisissez votre culture et découvrez la meilleure recommandation pour votre sol.
+          </p>
+        </div>
+      </section>
+
+      <div class="zone-principale-reco">
+        <!-- ÉTAPE 1 : LOCALISATION DE VOTRE PARCELLE -->
+        <section class="carte-etape-reco">
+          <div class="entete-etape-reco">
+            <span class="numero-etape">1</span>
+            <div>
+              <h2>Localisation de votre parcelle</h2>
+              <p>Indiquez les informations de votre champ pour une analyse précise.</p>
+            </div>
+          </div>
+
+          <div class="grille-localisation">
+            <!-- Colonne gauche : Formulaire -->
+            <div class="formulaire-parcelle">
+              <div class="groupe-champ">
+                <label for="nom-parcelle">Nom de la parcelle *</label>
+                <input type="text" id="nom-parcelle" value="Champ Nord" placeholder="Ex : Champ Nord">
+              </div>
+
+              <div class="groupe-champ">
+                <label for="ville-parcelle">Localisation (village, commune, région) *</label>
+                <select id="ville-parcelle">
+                  <option value="Yamoussoukro" selected>Yamoussoukro</option>
+                  <option value="Bouaké">Bouaké</option>
+                  <option value="Korhogo">Korhogo</option>
+                  <option value="Daloa">Daloa</option>
+                  <option value="Abidjan">Abidjan</option>
+                </select>
+              </div>
+
+              <div class="groupe-champ">
+                <label for="gps-parcelle">Coordonnées GPS *</label>
+                <div class="ligne-gps">
+                  <input type="text" id="gps-parcelle" value="6.8200, -5.2800" placeholder="Latitude, Longitude">
+                  <button type="button" id="bouton-localiser" class="bouton-localiser">Me localiser</button>
+                </div>
+              </div>
+
+              <div class="groupe-champ">
+                <label for="superficie-parcelle">Superficie (optionnel)</label>
+                <input type="text" id="superficie-parcelle" value="2 ha" placeholder="Ex : 2 ha">
+              </div>
+            </div>
+
+            <!-- Colonne centrale : Aperçu satellite -->
+            <div class="apercu-carte-satellite">
+              <div class="boutons-zoom">
+                <button type="button" aria-label="Zoomer">+</button>
+                <button type="button" aria-label="Dézoomer">−</button>
+              </div>
+              <div class="polygone-parcelle">
+                <span class="marqueur-gps">●</span>
+              </div>
+              <span class="badge-parcelle-detectee">Parcelle détectée ✓</span>
+            </div>
+
+            <!-- Colonne droite : Résumé de la parcelle -->
+            <aside class="resume-parcelle">
+              <h3>Votre parcelle</h3>
+              <ul class="liste-infos-parcelle">
+                <li><strong>Nom :</strong> <span id="affichage-nom">Champ Nord</span></li>
+                <li><strong>Localisation :</strong> <span id="affichage-ville">Yamoussoukro</span></li>
+                <li><strong>Coordonnées :</strong> <span id="affichage-gps">6.8200, -5.2800</span></li>
+                <li><strong>Superficie :</strong> <span id="affichage-superficie">2 ha</span></li>
+              </ul>
+              <div class="message-parcelle-ok">
+                <span class="coche-verte">✓</span>
+                <span>Parcelle enregistrée avec succès !</span>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- ÉTAPE 2 : CHOISISSEZ UNE CULTURE -->
+        <section class="carte-etape-reco">
+          <div class="entete-etape-reco">
+            <span class="numero-etape">2</span>
+            <div>
+              <h2>Choisissez une culture</h2>
+              <p>Sélectionnez la culture que vous souhaitez cultiver.</p>
+            </div>
+          </div>
+
+          <div class="grille-cultures">
+            <!-- Colonne gauche : Sélecteur et fiche de la culture choisie -->
+            <div class="colonne-culture-active">
+              <select id="selecteur-culture" class="menu-deroulant-culture" aria-label="Choisir une culture">
+                <option value="mais" selected>Maïs</option>
+                <option value="riz">Riz</option>
+                <option value="manioc">Manioc</option>
+                <option value="arachide">Arachide</option>
+                <option value="soja">Soja</option>
+                <option value="igname">Igname</option>
+                <option value="tomate">Tomate</option>
+                <option value="piment">Piment</option>
+                <option value="banane">Banane plantain</option>
+              </select>
+
+              <div class="fiche-culture-principale">
+                <img id="image-culture-active" src="../images/culture-mais.jpg" alt="Culture sélectionnée">
+                <div class="details-culture-active">
+                  <h3 id="titre-culture-active">Maïs</h3>
+                  <p id="description-culture-active">
+                    Une culture vivrière très productive, adaptée à de nombreux sols.
+                  </p>
+                  <a href="#resultat-compatibilite" class="bouton-besoins">ⓘ Voir les besoins</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Colonne droite : Grille des 8 autres cultures cliquables -->
+            <div class="grille-vignettes-cultures">
+              <button type="button" class="vignette-culture" data-culture="riz">
+                <img src="../images/culture-riz.jpg" alt="Riz">
+                <span>Riz</span>
+              </button>
+
+              <button type="button" class="vignette-culture" data-culture="manioc">
+                <img src="../images/culture-manioc.jpg" alt="Manioc">
+                <span>Manioc</span>
+              </button>
+
+              <button type="button" class="vignette-culture" data-culture="arachide">
+                <img src="../images/culture-arachide.jpg" alt="Arachide">
+                <span>Arachide</span>
+              </button>
+
+              <button type="button" class="vignette-culture" data-culture="soja">
+                <img src="../images/culture-soja.jpg" alt="Soja">
+                <span>Soja</span>
+              </button>
+
+              <button type="button" class="vignette-culture" data-culture="igname">
+                <img src="../images/culture-igname.jpg" alt="Igname">
+                <span>Igname</span>
+              </button>
+
+              <button type="button" class="vignette-culture" data-culture="tomate">
+                <img src="../images/culture-tomate.jpg" alt="Tomate">
+                <span>Tomate</span>
+              </button>
+
+              <button type="button" class="vignette-culture" data-culture="piment">
+                <img src="../images/culture-piment.jpg" alt="Piment">
+                <span>Piment</span>
+              </button>
+
+              <button type="button" class="vignette-culture" data-culture="banane">
+                <img src="../images/culture-banane.jpg" alt="Banane plantain">
+                <span>Banane plantain</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ÉTAPE 3 : RÉSULTAT DE COMPATIBILITÉ -->
+        <section id="resultat-compatibilite" class="carte-etape-reco">
+          <div class="entete-etape-reco">
+            <span class="numero-etape">3</span>
+            <div>
+              <h2>Résultat de compatibilité</h2>
+              <p>Voici l’analyse basée sur les caractéristiques de votre sol et les besoins de la culture.</p>
+            </div>
+          </div>
+
+          <div class="grille-resultat">
+            <!-- Jauge circulaire -->
+            <div class="bloc-jauge">
+              <div class="cercle-score" id="cercle-score">
+                <div class="interieur-score">
+                  <strong id="valeur-score">92%</strong>
+                  <span>Compatible</span>
+                </div>
+              </div>
+              <span class="badge-score-ok">✓</span>
+            </div>
+
+            <!-- Verdict principal -->
+            <div class="bloc-verdict">
+              <div class="icone-pouce">👍</div>
+              <h3 id="titre-verdict">Votre sol est très adapté au maïs !</h3>
+              <p id="texte-verdict">
+                Vous pouvez cultiver cette culture avec de bonnes conditions de croissance.
+              </p>
+            </div>
+
+            <!-- Caractéristiques du sol -->
+            <div class="bloc-caracteristiques">
+              <h4>Caractéristiques du sol</h4>
+              <ul>
+                <li>✓ pH : <strong>6,0</strong> (idéal : 5,5 – 7,0)</li>
+                <li>✓ Azote (N) : <strong>Bon</strong></li>
+                <li>✓ Phosphore (P) : <strong>Bon</strong></li>
+                <li>✓ Potassium (K) : <strong>Bon</strong></li>
+                <li>✓ Matière organique : <strong>Élevée</strong></li>
+                <li>✓ Texture : <strong>Argilo-limoneuse</strong></li>
+              </ul>
+            </div>
+
+            <!-- Points forts et points à améliorer -->
+            <div class="bloc-points">
+              <div class="encart-points-forts">
+                <h4>Points forts</h4>
+                <ul id="liste-points-forts">
+                  <li>✓ pH adapté</li>
+                  <li>✓ Bonne matière organique</li>
+                  <li>✓ Sol bien structuré</li>
+                </ul>
+              </div>
+
+              <div class="encart-ameliorer">
+                <h4>⚠ À améliorer</h4>
+                <p id="texte-ameliorer">+ Augmenter légèrement le phosphore</p>
+              </div>
+            </div>
+
+            <!-- Conseils agronomiques -->
+            <div class="bloc-conseils">
+              <div class="entete-conseils">Conseils agronomiques</div>
+              <ul id="liste-conseils">
+                <li>✓ Maintenez une bonne fertilisation phosphatée.</li>
+                <li>✓ Surveillez l’humidité du sol.</li>
+                <li>✓ Utilisez des semences de qualité.</li>
+                <li>✓ Pratiquez une rotation des cultures.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="pied-page">
+      <div class="pied-haut">
+        <div class="pied-logo">
+          <img src="../images/Logo.png" alt="Logo CartoDrone">
+          <div>
+            <strong>CARTODRONE</strong>
+            <span>Innover pour une agriculture durable</span>
+          </div>
+        </div>
+        <div class="pied-reseaux">
+          <span>Suivez-nous :</span>
+          <a href="#"><img src="../images/facebook-black-32px-1796989281974.png" alt="Facebook"></a>
+          <a href="#"><img src="../images/brand-youtube-black-32px-1796989346200.png" alt="YouTube"></a>
+          <a href="#"><img src="../images/linkedin-black-32px-1796989383627.png" alt="LinkedIn"></a>
         </div>
       </div>
-      <div>
-        <h3>©Décembre 2026 CartoDrone. Tous droits réservés.</h3><br>
-        <p>Digital Farming School </p>
-        <p> LOHOUIN LOU FRESHNELLE MARIE JOVIALE</p>
-      </div>
 
-    </section>  </footer>
+      <hr class="trait-pied">
+
+      <div class="pied-bas">
+        <p>© 2026 CartoDrone. Tous droits réservés.</p>
+        <div class="pied-credits">
+          <span>Digital Farming School</span>
+          <span>LOHOUIN LOU FRESHNELLE MARIE JOVIALE</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
 </body>
 </html>
