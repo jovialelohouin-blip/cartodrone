@@ -1,13 +1,16 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Outil de recommandation agricole CartoDrone : localisez votre parcelle, choisissez votre culture et analysez la compatibilité de votre sol.">
+  <meta name="description"
+    content="Outil de recommandation agricole CartoDrone : localisez votre parcelle, choisissez votre culture et analysez la compatibilité de votre sol.">
   <title>Recommandation - CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body class="page-recommandation">
 
   <div class="conteneur-page">
@@ -22,58 +25,58 @@
       </a>
 
       <nav aria-label="Menu principal" class="menu-principal">
-  <ul>
-    <li>
-      <a href="../index.html">
-        <img src="../images/imagecartopourquoi.png" alt="" class="miniature-menu">
-        <span>Accueil</span>
-        <span class="chevron-menu" aria-hidden="true">&gt;</span>
-      </a>
-    </li>
-    <li>
-      <a href="cartographie.html">
-        <img src="../images/image1nosdomaines.png" alt="" class="miniature-menu">
-        <span>Cartographie</span>
-        <span class="chevron-menu" aria-hidden="true">&gt;</span>
-      </a>
-    </li>
-    <li>
-      <a href="fosse.html">
-        <img src="../images/image2nosdomaines.jpeg" alt="" class="miniature-menu">
-        <span>Fosse Pédologique</span>
-        <span class="chevron-menu" aria-hidden="true">&gt;</span>
-      </a>
-    </li>
-    <li>
-      <a href="analyses.html">
-        <img src="../images/texture-sol.png" alt="" class="miniature-menu">
-        <span>Analyse du Sol</span>
-        <span class="chevron-menu" aria-hidden="true">&gt;</span>
-      </a>
-    </li>
-    <li>
-      <a href="recommandation.html">
-        <img src="../images/image3nosdomaines.png" alt="" class="miniature-menu">
-        <span>Recommandation</span>
-        <span class="chevron-menu" aria-hidden="true">&gt;</span>
-      </a>
-    </li>
-    <li>
-      <a href="a-propos.html">
-        <img src="../images/image_c048b207.jpg" alt="" class="miniature-menu">
-        <span>A Propos</span>
-        <span class="chevron-menu" aria-hidden="true">&gt;</span>
-      </a>
-    </li>
-    <li>
-      <a href="contact.html">
-        <img src="../images/image-contact.jpg" alt="" class="miniature-menu">
-        <span>Contact</span>
-        <span class="chevron-menu" aria-hidden="true">&gt;</span>
-      </a>
-    </li>
-  </ul>
-</nav>
+        <ul>
+          <li>
+            <a href="../index.html">
+              <img src="../images/imagecartopourquoi.png" alt="" class="miniature-menu">
+              <span>Accueil</span>
+              <span class="chevron-menu" aria-hidden="true">&gt;</span>
+            </a>
+          </li>
+          <li>
+            <a href="cartographie.html">
+              <img src="../images/image1nosdomaines.png" alt="" class="miniature-menu">
+              <span>Cartographie</span>
+              <span class="chevron-menu" aria-hidden="true">&gt;</span>
+            </a>
+          </li>
+          <li>
+            <a href="fosse.html">
+              <img src="../images/image2nosdomaines.jpeg" alt="" class="miniature-menu">
+              <span>Fosse Pédologique</span>
+              <span class="chevron-menu" aria-hidden="true">&gt;</span>
+            </a>
+          </li>
+          <li>
+            <a href="analyses.html">
+              <img src="../images/texture-sol.png" alt="" class="miniature-menu">
+              <span>Analyse du Sol</span>
+              <span class="chevron-menu" aria-hidden="true">&gt;</span>
+            </a>
+          </li>
+          <li>
+            <a href="recommandation.html">
+              <img src="../images/image3nosdomaines.png" alt="" class="miniature-menu">
+              <span>Recommandation</span>
+              <span class="chevron-menu" aria-hidden="true">&gt;</span>
+            </a>
+          </li>
+          <li>
+            <a href="a-propos.html">
+              <img src="../images/image_c048b207.jpg" alt="" class="miniature-menu">
+              <span>A Propos</span>
+              <span class="chevron-menu" aria-hidden="true">&gt;</span>
+            </a>
+          </li>
+          <li>
+            <a href="contact.html">
+              <img src="../images/image-contact.jpg" alt="" class="miniature-menu">
+              <span>Contact</span>
+              <span class="chevron-menu" aria-hidden="true">&gt;</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
 
 
       <button type="button" class="bouton-menu" aria-label="Ouvrir le menu" aria-expanded="false">
@@ -115,28 +118,22 @@
               </div>
 
               <div class="groupe-champ">
-  <label for="ville-parcelle">Localisation (village, commune, région) *</label>
-  <input
-    type="text"
-    id="ville-parcelle"
-    list="suggestions-villes"
-    value="Yamoussoukro"
-    placeholder="Ex : Yamoussoukro, Toumodi, Daloa..."
-    required
-  >
-  <datalist id="suggestions-villes">
-    <option value="Yamoussoukro">
-    <option value="Abidjan">
-    <option value="Bouaké">
-    <option value="Daloa">
-    <option value="Korhogo">
-    <option value="San-Pédro">
-    <option value="Man">
-    <option value="Gagnoa">
-    <option value="Abengourou">
-    <option value="Toumodi">
-  </datalist>
-</div>
+                <label for="ville-parcelle">Localisation (village, commune, région) *</label>
+                <input type="text" id="ville-parcelle" list="suggestions-villes" value="Yamoussoukro"
+                  placeholder="Ex : Yamoussoukro, Toumodi, Daloa..." required>
+                <datalist id="suggestions-villes">
+                  <option value="Yamoussoukro">
+                  <option value="Abidjan">
+                  <option value="Bouaké">
+                  <option value="Daloa">
+                  <option value="Korhogo">
+                  <option value="San-Pédro">
+                  <option value="Man">
+                  <option value="Gagnoa">
+                  <option value="Abengourou">
+                  <option value="Toumodi">
+                </datalist>
+              </div>
 
 
               <div class="groupe-champ">
@@ -371,4 +368,5 @@
   </div>
 
 </body>
+
 </html>
