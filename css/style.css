@@ -3946,3 +3946,101 @@ body.page-recommandation {
   }
 }
 
+/* =========================================================
+   MENU BURGER AVEC MINIATURES PHOTOS (MAQUETTE MOBILE)
+   ========================================================= */
+
+/* Sur ordinateur : on cache les miniatures et les chevrons */
+@media (min-width: 961px) {
+  .miniature-menu,
+  .chevron-menu {
+    display: none !important;
+  }
+}
+
+/* Sur tablette et téléphone : panneau blanc avec miniatures et chevrons rouges */
+@media (max-width: 960px) {
+  .menu-principal,
+  .main-nav,
+  .menu-reco {
+    display: none !important;
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 14px;
+    left: auto;
+    width: 285px;
+    max-width: calc(100vw - 28px);
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 18px 20px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.16);
+    z-index: 999;
+  }
+
+  .menu-principal.ouvert,
+  .main-nav.ouvert,
+  .menu-reco.ouvert {
+    display: block !important;
+  }
+
+  .menu-principal ul,
+  .main-nav ul,
+  .menu-reco ul {
+    display: flex !important;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .menu-principal li,
+  .main-nav li,
+  .menu-reco li {
+    width: 100%;
+  }
+
+  .menu-principal a,
+  .main-nav a,
+  .menu-reco a {
+    display: flex !important;
+    align-items: center;
+    gap: 12px;
+    padding: 2px 0;
+    background: transparent !important;
+    color: #111111 !important;
+    font-size: 0.98rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.15s ease;
+  }
+
+  .menu-principal a:hover,
+  .main-nav a:hover,
+  .menu-reco a:hover {
+    transform: translateX(3px);
+  }
+
+  /* Miniature rectangulaire à gauche */
+  .miniature-menu {
+    display: block !important;
+    width: 48px;
+    height: 32px;
+    object-fit: cover;
+    border-radius: 4px;
+    flex-shrink: 0;
+    background-color: #e5e7eb;
+  }
+
+  /* Chevron rouge juste à côté du texte */
+  .chevron-menu {
+    display: inline-block !important;
+    color: #b91c1c;
+    font-size: 1.15rem;
+    font-weight: 800;
+    line-height: 1;
+    margin-left: 2px;
+  }
+}
+

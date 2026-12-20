@@ -79,10 +79,12 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   if (champVille) {
-    champVille.addEventListener("change", function () {
-      document.querySelector("#affichage-ville").textContent = champVille.value;
-    });
-  }
+  champVille.addEventListener("input", function () {
+    document.querySelector("#affichage-ville").textContent =
+      champVille.value || "Non renseignée";
+  });
+}
+
 
   if (champGps) {
     champGps.addEventListener("input", function () {
